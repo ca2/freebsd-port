@@ -10,3 +10,19 @@
 	path = graphics3d
 	url = ../port-graphics3d
 	branch = main
+[submodule "multimedia"]
+	path = multimedia
+	url = ../../cpp-port/port-multimedia
+	branch = main
+[submodule "graphics"]
+	path = graphics
+	url = ../../cpp-port/freebsd-port-graphics
+	branch = main
+[submodule "imaging"]
+	path = imaging
+	url = ../../cpp-port/port-imaging
+	branch = main
+[submodule "audio"]
+	path = audio
+	url = ../port-audio
+	branch = main
