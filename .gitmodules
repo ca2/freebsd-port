@@ -8,7 +8,7 @@
 	branch = main
 [submodule "graphics3d"]
 	path = graphics3d
-	url = ../port-graphics3d
+	url = ../../cpp-port/freebsd-port-graphics3d
 	branch = main
 [submodule "multimedia"]
 	path = multimedia

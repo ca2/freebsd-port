@@ -20,7 +20,9 @@ endif()
 if(${DESKTOP_AMBIENT} AND ${INCLUDE_GPU})
 
    add_subdirectory(graphics3d/glad)
-   add_subdirectory(graphics3d/ktx)
+   if(NOT ${FREEBSD_BASELINE_BUILD})
+      add_subdirectory(graphics3d/ktx)
+   endif()
 
 
 endif()
